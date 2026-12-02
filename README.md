@@ -7,6 +7,7 @@
 ## 目录结构
 
 ```
+├── .git/
 ├── .gitignore
 ├── 1.hand_gesture_collector.py
 ├── 1手部检测.py
@@ -20,6 +21,7 @@
 ├── deploy_age.prototxt
 ├── deploy_gender.prototxt
 ├── opencv_face_detector.pbtxt
+├── README.md
 ├── 年龄性别+表情识别+疲劳检测.py
 ├── 换脸.py
 ├── 视频换脸.py
